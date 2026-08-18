@@ -64,6 +64,7 @@ frp also offers a P2P connect mode.
     * [Enable HTTPS for a local HTTP(S) service](#enable-https-for-a-local-https-service)
     * [Expose your service privately](#expose-your-service-privately)
     * [P2P Mode](#p2p-mode)
+* [Deploy frps on Sealos](#deploy-frps-on-sealos)
 * [Features](#features)
     * [Configuration Files](#configuration-files)
     * [Using Environment Variables](#using-environment-variables)
@@ -485,6 +486,12 @@ Note that it may not work with all types of NAT devices. You might want to fallb
 3. On machine C, connect to SSH on machine B, using this command:
 
   `ssh -oPort=6000 127.0.0.1`
+
+## Deploy frps on Sealos
+
+[![Deploy on Sealos](https://sealos.io/Deploy-on-Sealos.svg)](https://sealos.io/products/app-store/frp)
+
+The Sealos community template deploys the official frps v0.70.0 image with token authentication, a protected dashboard, and public control and TCP proxy ports. Set the dashboard username, dashboard password, and shared frp token during deployment.
 
 ## Features
 

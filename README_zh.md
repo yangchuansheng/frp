@@ -82,6 +82,12 @@ v2 的构想是基于我多年在云原生领域，特别是在 K8s 和 ServiceM
 
 完整文档已经迁移至 [https://gofrp.org](https://gofrp.org)。
 
+## 在 Sealos 上部署 frps
+
+[![在 Sealos 上部署](https://sealos.io/Deploy-on-Sealos.svg)](https://sealos.io/products/app-store/frp)
+
+Sealos 社区模板使用官方 frps v0.70.0 镜像，提供 token 认证、受保护的监控面板、公共控制端口和 TCP 代理端口。部署时请设置监控面板用户名、监控面板密码和共享 frp token。
+
 ## 为 frp 做贡献
 
 frp 是一个免费且开源的项目，我们欢迎任何人为其开发和进步贡献力量。
